@@ -8,7 +8,6 @@
   const count = document.querySelector('#count');
   document.querySelector('#year').textContent = new Date().getFullYear();
   let atual = 'Todos';
-  const aviso = 'Preço sujeito a alterações conforme ofertas, estoque e condições da plataforma.';
   const brl = new Intl.NumberFormat('pt-BR', {style:'currency', currency:'BRL'});
   function criar(tag, cls, texto) { const el=document.createElement(tag); if(cls) el.className=cls; if(texto !== undefined) el.textContent=texto; return el; }
   function seguro(url) { try {const u=new URL(url);return u.protocol==='https:' ? u.href : null;} catch {return null;} }
@@ -25,9 +24,8 @@
       if(p.destaque) visual.append(criar('span','badge','Destaque'));
       const body=criar('div','card-body');body.append(criar('h3','card-name',p.nome||'Produto'));
       if(typeof p.preco==='number' && Number.isFinite(p.preco)) body.append(criar('div','price',brl.format(p.preco)));
-      body.append(criar('p','price-note',aviso));
       const link=seguro(p.link);const cta=criar(link?'a':'span','cta');
-      if(link){cta.append(criar('span','cta-label','Ver oferta'));const arrow=criar('span','cta-arrow','↗');arrow.setAttribute('aria-hidden','true');cta.append(arrow);cta.href=link;cta.target='_blank';cta.rel='noopener noreferrer sponsored nofollow';cta.setAttribute('aria-label',`Ver oferta de ${p.nome} na Shopee (abre nova aba)`);} else {cta.textContent='Oferta indisponível';cta.classList.add('disabled');}
+      if(link){cta.append(criar('span','cta-label','Ver oferta'));const arrowWrap=criar('span','cta-arrow');arrowWrap.setAttribute('aria-hidden','true');const arrowSvg=document.createElementNS('http://www.w3.org/2000/svg','svg');Object.entries({viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':'3','stroke-linecap':'round','stroke-linejoin':'round'}).forEach(([key,value])=>arrowSvg.setAttribute(key,value));arrowSvg.innerHTML='<path d="M7 17 17 7M8 7h9v9"/>';arrowWrap.append(arrowSvg);cta.append(arrowWrap);cta.href=link;cta.target='_blank';cta.rel='noopener noreferrer sponsored nofollow';cta.setAttribute('aria-label',`Ver oferta de ${p.nome} na Shopee (abre nova aba)`);} else {cta.textContent='Oferta indisponível';cta.classList.add('disabled');}
       body.append(cta);card.append(visual,body);grid.append(card);
     });
   }
