@@ -63,3 +63,13 @@ h1 .marketplace-title-icon {
   .card-name{font-size:15px;min-height:0}
   .cta{padding:14px;font-size:15px}
 }
+
+/* Carrossel de imagens do card (2026-12-07): setas laterais e bolinhas. */
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:1px solid #ffffff33;background:#00000066;color:#fff;font-size:22px;font-weight:700;line-height:1;display:grid;place-items:center;cursor:pointer;z-index:2;padding:0 0 2px}
+.car-btn.prev{left:10px}
+.car-btn.next{right:10px}
+.car-btn:hover{background:var(--marketplace-accent)}
+.car-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px;z-index:2}
+.car-dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:#ffffff80;cursor:pointer}
+.car-dot[aria-pressed="true"]{background:var(--neon-yellow);width:22px;border-radius:5px}
+.car-btn:focus-visible,.car-dot:focus-visible{outline:2px solid #fff;outline-offset:2px}
