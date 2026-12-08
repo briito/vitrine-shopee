@@ -38,3 +38,17 @@ h1 .marketplace-title-icon {
 .filter-label{min-width:0;overflow-wrap:normal}
 .filter:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:620px){.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.filter{padding:6px 8px;gap:5px}.filter-icon{width:18px;height:18px;flex-basis:18px}}
+
+/* Ajustes de 2026-12-07 (pedido do Onésimo, padrão do print Radar F5):
+   - Botões de categoria não selecionados: palavra branca, ícone verde-limão (#ccff00).
+   - Categoria selecionada: continua laranja Shopee, palavra e ícone brancos.
+   - Botão "Ver oferta" do card: laranja Shopee, seta verde-limão maior e afastada. */
+.filter{color:#fff}
+.filter .filter-icon{color:var(--neon-yellow)}
+.filter[aria-pressed="true"]{color:#fff}
+.filter[aria-pressed="true"] .filter-icon{color:#fff}
+.filter:hover{color:#fff}
+.cta{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--marketplace-accent);color:#fff}
+.cta:hover{background:#fa6243;filter:none}
+.cta .cta-arrow{color:var(--neon-yellow);font-size:19px;font-weight:800;line-height:1;transform:translateY(-1px)}
+.cta.disabled{background:#4a4a55}
