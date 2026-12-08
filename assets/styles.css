@@ -48,9 +48,11 @@ h1 .marketplace-title-icon {
 .filter[aria-pressed="true"]{color:#fff}
 .filter[aria-pressed="true"] .filter-icon{color:#fff}
 .filter:hover{color:#fff}
-.cta{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--marketplace-accent);color:#fff}
+.cta{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--marketplace-accent);color:#fff;font-size:15px}
 .cta:hover{background:#fa6243;filter:none}
-.cta .cta-arrow{color:var(--neon-yellow);font-size:19px;font-weight:800;line-height:1;transform:translateY(-1px)}
+.cta .cta-arrow{color:#fff;display:inline-flex;line-height:1;transform:translateY(-1px)}
+.cta .cta-arrow svg{width:22px;height:22px;display:block}
+.card-body .cta{margin-top:auto}
 .cta.disabled{background:#4a4a55}
 
 /* Ajuste de 2026-12-07 (pedido do Onésimo): no celular, 1 card por linha,
@@ -59,5 +61,5 @@ h1 .marketplace-title-icon {
   .grid{grid-template-columns:1fr;gap:18px}
   .card-body{padding:16px}
   .card-name{font-size:15px;min-height:0}
-  .cta{padding:14px;font-size:14px}
+  .cta{padding:14px;font-size:15px}
 }
