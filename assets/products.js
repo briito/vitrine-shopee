@@ -17,6 +17,12 @@ window.PRODUTOS = [
     nome: 'Suqueira Plástica com Tampa para Geladeira — 2,8 L',
     categoria: 'Casa e Cozinha',
     imagem: 'https://down-br.img.susercontent.com/file/br-11134207-81z1k-mfj2443cbnk59b',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-81z1k-mfj2443cbnk59b',
+      'https://down-br.img.susercontent.com/file/br-11134207-820li-msf0eskgw5j9b3',
+      'https://down-br.img.susercontent.com/file/br-11134207-820ls-mr7nu0kcjv2e2a',
+      'https://down-br.img.susercontent.com/file/br-11134207-81z1k-mfj2443cfv9h3b'
+    ],
     link: 'https://s.shopee.com.br/30q9qujROr'
   },
   {
@@ -24,6 +30,12 @@ window.PRODUTOS = [
     nome: 'Kit de Facas Gourmet — 6 Peças',
     categoria: 'Casa e Cozinha',
     imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-7rcc7-m65hfgi2oj0u99',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rcc7-m65hfgi2oj0u99',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rcel-m65hf8tzwkwu8a',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rceb-m65hf9v6e6fr12',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rcdv-m65hfau4yyyoda'
+    ],
     link: 'https://s.shopee.com.br/3VmQVWlxrw?share_channel_code=1'
   },
   {
@@ -31,6 +43,12 @@ window.PRODUTOS = [
     nome: 'Mini Processador Triturador Sem Fio — 250 ml',
     categoria: 'Casa e Cozinha',
     imagem: 'https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj3udlk9mg3q31',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-81ztc-mj3udlk9mg3q31',
+      'https://down-br.img.susercontent.com/file/br-11134207-820mg-mnxpmvljjwucb8',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-mc1tmmwnxynb1a',
+      'https://down-br.img.susercontent.com/file/br-11134207-81ztc-mkaq8qcxs0sic5'
+    ],
     link: 'https://s.shopee.com.br/3LT0ObasAQ?share_channel_code=1'
   },
   {
@@ -38,6 +56,11 @@ window.PRODUTOS = [
     nome: 'Afiador Amolador de Facas em Aço Inox — 3 Bordas',
     categoria: 'Casa e Cozinha',
     imagem: 'https://down-br.img.susercontent.com/file/br-11134207-7qukw-lgly6f0hnpl25b',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-7qukw-lgly6f0hnpl25b',
+      'https://down-br.img.susercontent.com/file/br-11134207-7qukw-lgly6f0huqfaf3',
+      'https://down-br.img.susercontent.com/file/br-11134207-7qukw-lgly6f0icznj63'
+    ],
     link: 'https://s.shopee.com.br/3VmQaz7ke7?share_channel_code=1'
   },
   {
@@ -45,6 +68,12 @@ window.PRODUTOS = [
     nome: 'Garrafa Inox Térmica com Capinha de Silicone',
     categoria: 'Casa e Cozinha',
     imagem: 'https://down-br.img.susercontent.com/file/br-11134207-7r98o-md27jo7ud83688',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-md27jo7ud83688',
+      'https://down-br.img.susercontent.com/file/br-11134207-820m5-mt00jk3e0eme7b',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-md27jo7ubtiq65',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-md27jo7uemnm93'
+    ],
     link: 'https://s.shopee.com.br/3VmQb41GNv?share_channel_code=1'
   }
 ];
