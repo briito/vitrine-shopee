@@ -73,3 +73,9 @@ h1 .marketplace-title-icon {
 .car-dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:#ffffff80;cursor:pointer}
 .car-dot[aria-pressed="true"]{background:var(--neon-yellow);width:22px;border-radius:5px}
 .car-btn:focus-visible,.car-dot:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* Arrastar/deslizar o carrossel com o dedo (celular) ou o mouse (computador). */
+.card-visual{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.card-visual.dragging{cursor:grabbing}
+.card-visual img{pointer-events:none}
+.card-visual:not(.dragging) img{transition:transform .2s ease}
