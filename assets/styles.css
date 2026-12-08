@@ -52,3 +52,12 @@ h1 .marketplace-title-icon {
 .cta:hover{background:#fa6243;filter:none}
 .cta .cta-arrow{color:var(--neon-yellow);font-size:19px;font-weight:800;line-height:1;transform:translateY(-1px)}
 .cta.disabled{background:#4a4a55}
+
+/* Ajuste de 2026-12-07 (pedido do Onésimo): no celular, 1 card por linha,
+   ocupando toda a largura, com imagem e botão proporcionais. */
+@media(max-width:620px){
+  .grid{grid-template-columns:1fr;gap:18px}
+  .card-body{padding:16px}
+  .card-name{font-size:15px;min-height:0}
+  .cta{padding:14px;font-size:14px}
+}
