@@ -20,7 +20,16 @@
     lista.forEach(p=>{
       const card=criar('article','card');
       const visual=criar('div','card-visual');
-      if(p.imagem){const img=criar('img');img.src=p.imagem;img.alt=p.nome||'Imagem do produto';img.loading='lazy';img.decoding='async';visual.append(img);} else {visual.append(criar('span','image-placeholder','Imagem em breve'));}
+      const fotos=Array.isArray(p.imagens)&&p.imagens.length?p.imagens:(p.imagem?[p.imagem]:[]);
+      if(fotos.length){const img=criar('img');img.src=fotos[0];img.alt=p.nome||'Imagem do produto';img.loading='lazy';img.decoding='async';visual.append(img);
+        if(fotos.length>1){let atualFoto=0;const dots=[];
+          const mostrar=(i)=>{atualFoto=(i+fotos.length)%fotos.length;img.src=fotos[atualFoto];img.alt=`${p.nome||'Imagem do produto'} — foto ${atualFoto+1} de ${fotos.length}`;dots.forEach((d,j)=>{d.setAttribute('aria-pressed',String(j===atualFoto));});};
+          const btnFoto=(cls,rotulo,delta)=>{const b=criar('button',cls);b.type='button';b.setAttribute('aria-label',rotulo);b.textContent=delta<0?'‹':'›';b.addEventListener('click',()=>mostrar(atualFoto+delta));return b;};
+          visual.append(btnFoto('car-btn prev','Foto anterior',-1),btnFoto('car-btn next','Próxima foto',1));
+          const dotsWrap=criar('div','car-dots');
+          fotos.forEach((_,j)=>{const d=criar('button','car-dot');d.type='button';d.setAttribute('aria-label',`Ir para foto ${j+1} de ${fotos.length}`);d.setAttribute('aria-pressed',String(j===0));d.addEventListener('click',()=>mostrar(j));dots.push(d);dotsWrap.append(d);});
+          visual.append(dotsWrap);}
+      } else {visual.append(criar('span','image-placeholder','Imagem em breve'));}
       if(p.destaque) visual.append(criar('span','badge','Destaque'));
       const body=criar('div','card-body');body.append(criar('h3','card-name',p.nome||'Produto'));
       if(typeof p.preco==='number' && Number.isFinite(p.preco)) body.append(criar('div','price',brl.format(p.preco)));
