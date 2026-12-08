@@ -37,7 +37,7 @@ window.PRODUTOS = [
     id: 'produto-004',
     nome: 'Afiador Amolador de Facas em Aço Inox — 3 Bordas',
     categoria: 'Casa e Cozinha',
-    imagem: 'https://cf.shopee.com.br/file/br-11134207-7r98o-lv0i0z3xdbtmb8',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-7qukw-lgly6f0hnpl25b',
     link: 'https://s.shopee.com.br/3VmQaz7ke7?share_channel_code=1'
   },
   {
