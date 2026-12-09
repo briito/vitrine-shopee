@@ -161,6 +161,19 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/sg-11134201-822zp-mi143mzne2o227'
     ],
     link: 'https://s.shopee.com.br/70MKcU7GgU?share_channel_code=1'
+  },
+  {
+    id: 'produto-011',
+    nome: 'Máquina de Barbear e Aparador 3 em 1',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://down-br.img.susercontent.com/file/04527aa2d9d6a2e8d2b68d715f079947',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/04527aa2d9d6a2e8d2b68d715f079947',
+      'https://down-br.img.susercontent.com/file/45dc0bd8e1b38183cde177ae89080971',
+      'https://down-br.img.susercontent.com/file/09b8cd2cc5f7eb7995637898a6f44880',
+      'https://down-br.img.susercontent.com/file/696fa655fff18e6e3212b61c3e840e74'
+    ],
+    link: 'https://s.shopee.com.br/60TnQuiD0i?share_channel_code=1'
   }
 
 ];
