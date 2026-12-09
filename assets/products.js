@@ -189,6 +189,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/sg-11134201-8258r-mwhbrw4ldczz8f'
     ],
     link: 'https://s.shopee.com.br/70MKcozCIg?share_channel_code=1'
+  },
+  {
+    id: 'produto-013',
+    nome: 'Kit Anti-Acne Trio Principia',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820l4-mm1wtgtpyd4w38',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820l4-mm1wtgtpyd4w38',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lu-mm1wtgtq169sbc',
+      'https://down-br.img.susercontent.com/file/br-11134207-820l8-mm1wtgtpzrpc6b',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lt-mm1wtgtq2ku83c',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lh-mm1wtgtq3zeocf',
+      'https://down-br.img.susercontent.com/file/br-11134207-820l6-mm1wtgtq6sjk68'
+    ],
+    link: 'https://s.shopee.com.br/4B29FkSkch?share_channel_code=1'
   }
 
 ];
