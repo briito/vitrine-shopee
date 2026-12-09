@@ -320,6 +320,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/eacf8660d8df759ae94c432dd015c3b9'
     ],
     link: 'https://s.shopee.com.br/60TnRjEoB5?share_channel_code=1'
+  },
+  {
+    id: 'produto-022',
+    nome: 'Jogo de Chave Catraca 40/46 Peças',
+    categoria: 'Ferramentas',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820l9-mqt86n8incape7',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820l9-mqt86n8incape7',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lb-mr61n2k5fpja63',
+      'https://down-br.img.susercontent.com/file/br-11134207-820ly-mr61n2k5h43q81',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lv-mr61n2k5eayu21',
+      'https://down-br.img.susercontent.com/file/sg-11134201-82598-mqzsv57sgmwyb1',
+      'https://down-br.img.susercontent.com/file/sg-11134201-82592-mqzsnbkj85c670'
+    ],
+    link: 'https://s.shopee.com.br/8AYI1k1lTA?share_channel_code=1'
   }
 
 ];
