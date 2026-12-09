@@ -380,6 +380,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/sg-11134201-8258m-mqr4i34yheyo89'
     ],
     link: 'https://s.shopee.com.br/2LaV5FvVA2?share_channel_code=1'
+  },
+  {
+    id: 'produto-026',
+    nome: 'iPhone 17 Pro e Pro Max 256GB e 512GB',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820lp-mtuelx65gflu5d',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820lp-mtuelx65gflu5d',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lz-mtuelx5w0i6bd3',
+      'https://down-br.img.susercontent.com/file/br-11134207-820m1-mtuelx653shuea',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lv-mtuelx65572a82',
+      'https://down-br.img.susercontent.com/file/br-11134207-820li-mtuelx656lmq71',
+      'https://down-br.img.susercontent.com/file/br-11134207-820mb-mtuelx659ermc9'
+    ],
+    link: 'https://s.shopee.com.br/2gDLU28CjD?share_channel_code=1'
   }
 
 ];
