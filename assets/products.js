@@ -425,6 +425,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134201-820mf-mr1u4s9r4xzb81'
     ],
     link: 'https://s.shopee.com.br/80Erpu3ss3?share_channel_code=1'
+  },
+  {
+    id: 'produto-029',
+    nome: 'Suporte com Carregador Magnético de Mesa',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-8260v-mli71by0boco70',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/sg-11134201-8260v-mli71by0boco70',
+      'https://down-br.img.susercontent.com/file/sg-11134201-82633-mli71c0im2h41e',
+      'https://down-br.img.susercontent.com/file/sg-11134201-825zy-mli71c18lj40cf',
+      'https://down-br.img.susercontent.com/file/sg-11134201-8262l-mli71cfql4htb7',
+      'https://down-br.img.susercontent.com/file/sg-11134201-82630-mli71d2t4suc28',
+      'https://down-br.img.susercontent.com/file/sg-11134201-8262y-mli71cb67bi994'
+    ],
+    link: 'https://s.shopee.com.br/6AnDeZaNz5?share_channel_code=1'
   }
 
 ];
