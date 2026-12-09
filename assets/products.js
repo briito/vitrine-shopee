@@ -99,6 +99,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/sg-11134201-7rdwc-lxgko28vy3483d'
     ],
     link: 'https://s.shopee.com.br/9KkFOCmXNa?share_channel_code=1'
+  },
+  {
+    id: 'produto-007',
+    nome: 'Fone Gamer ATTACK SHARK L80PRO',
+    categoria: 'Tecnologia',
+    imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-8258j-mqx0quay40zpea',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/sg-11134201-8258j-mqx0quay40zpea',
+      'https://down-br.img.susercontent.com/file/sg-11134301-825ab-mq5wen25gcg28b',
+      'https://down-br.img.susercontent.com/file/sg-11134301-825b0-mq5yqo3onwgd17',
+      'https://down-br.img.susercontent.com/file/sg-11134301-82590-mq5yqo1yxq17ed',
+      'https://down-br.img.susercontent.com/file/sg-11134301-825bb-mq5yqnsb1qm905',
+      'https://down-br.img.susercontent.com/file/sg-11134301-8258u-mq5yqnyqjkel12'
+    ],
+    link: 'https://s.shopee.com.br/1157T2np93?share_channel_code=1'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
