@@ -260,6 +260,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-820lj-mptpu3hhujnkd9'
     ],
     link: 'https://s.shopee.com.br/7Afkpb8urE?share_channel_code=1'
+  },
+  {
+    id: 'produto-018',
+    nome: 'Caminha Redonda Pets Sherpa',
+    categoria: 'Pets',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820ly-ms5i12u2jw932d',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820ly-ms5i12u2jw932d',
+      'https://down-br.img.susercontent.com/file/br-11134207-820m6-mrag4gw1kw063c',
+      'https://down-br.img.susercontent.com/file/br-11134207-820m3-mpayljykldl148',
+      'https://down-br.img.susercontent.com/file/br-11134207-820m5-mpayljykplad06',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-m6eb4bb0fuiv82',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lt-mpayljykms5hb2'
+    ],
+    link: 'https://s.shopee.com.br/6fjUEhfDI9?share_channel_code=1'
   }
 
 ];
