@@ -395,6 +395,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-820mb-mtuelx659ermc9'
     ],
     link: 'https://s.shopee.com.br/2gDLU28CjD?share_channel_code=1'
+  },
+  {
+    id: 'produto-027',
+    nome: 'Suporte Porta Celular Moto Bike à Prova d'Água 360°',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134201-7r98o-m1ioorbbsm3532',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134201-7r98o-m1ioorbbsm3532',
+      'https://down-br.img.susercontent.com/file/br-11134207-820m2-mrbz9otoyjnq52',
+      'https://down-br.img.susercontent.com/file/br-11134201-7r98o-m1iooron94gh5f',
+      'https://down-br.img.susercontent.com/file/br-11134201-7r98o-m1ioorqb6oeg2f',
+      'https://down-br.img.susercontent.com/file/br-11134201-7r98o-m1ioorrf7v2g28',
+      'https://down-br.img.susercontent.com/file/br-11134201-7r98o-m1ioorst30yy07'
+    ],
+    link: 'https://s.shopee.com.br/4B29GpAU9w?share_channel_code=1'
   }
 
 ];
