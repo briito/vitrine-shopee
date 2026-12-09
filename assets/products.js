@@ -290,6 +290,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-820lz-mtpkz27qzjlv7d'
     ],
     link: 'https://s.shopee.com.br/6VQ42Pjm6j?share_channel_code=1'
+  },
+  {
+    id: 'produto-020',
+    nome: 'Rampa Casa de Gato Toca Arranhador',
+    categoria: 'Pets',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjppm99xbuh244',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjppm99xbuh244',
+      'https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjppm99x3f2e73',
+      'https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjppm99x4tmubd',
+      'https://down-br.img.susercontent.com/file/br-11134207-820m2-mt706p7qjtvr82',
+      'https://down-br.img.susercontent.com/file/br-11134207-81ztc-mjppm99xafwme8',
+      'https://down-br.img.susercontent.com/file/br-11134207-820ld-msk4tub3mex3d5'
+    ],
+    link: 'https://s.shopee.com.br/AKcmbVBxTP?share_channel_code=1'
   }
 
 ];
