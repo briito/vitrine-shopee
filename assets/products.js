@@ -84,6 +84,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-7r98o-md27jo7ug18288'
     ],
     link: 'https://s.shopee.com.br/3VmQb41GNv?share_channel_code=1'
+  },
+  {
+    id: 'produto-006',
+    nome: 'Smart Watch Tela Infinita com Duas Pulseiras',
+    categoria: 'Tecnologia',
+    imagem: 'https://down-br.img.susercontent.com/file/cn-11134207-7ras8-m92pfyfsgsdu73',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/cn-11134207-7ras8-m92pfyfsgsdu73',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdwg-lxgkm1iqdfgm72',
+      'https://down-br.img.susercontent.com/file/cn-11134207-7ras8-m92pfzf117zm8f',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdy5-lxgkmo0xh7k65b',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdw6-lxgkn5hxwqnd55',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdwc-lxgko28vy3483d'
+    ],
+    link: 'https://s.shopee.com.br/9KkFOCmXNa?share_channel_code=1'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
