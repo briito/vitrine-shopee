@@ -365,6 +365,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-7r98o-mawcsa5pbwjzc1'
     ],
     link: 'https://s.shopee.com.br/1qeEUBb3Sw?share_channel_code=1'
+  },
+  {
+    id: 'produto-025',
+    nome: 'Nível a Laser Auto Nivelante 360°',
+    categoria: 'Ferramentas',
+    imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-825ba-mqr4rjfm6hhd17',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/sg-11134201-825ba-mqr4rjfm6hhd17',
+      'https://down-br.img.susercontent.com/file/sg-11134201-8259f-mtame0nzvymgfc',
+      'https://down-br.img.susercontent.com/file/sg-11134201-825ar-mqr4rky51jwi55',
+      'https://down-br.img.susercontent.com/file/sg-11134201-82582-mqr4i30anyf542',
+      'https://down-br.img.susercontent.com/file/sg-11134201-82582-mqr4i35ocphn29',
+      'https://down-br.img.susercontent.com/file/sg-11134201-8258m-mqr4i34yheyo89'
+    ],
+    link: 'https://s.shopee.com.br/2LaV5FvVA2?share_channel_code=1'
   }
 
 ];
