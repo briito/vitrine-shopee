@@ -204,6 +204,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-820l6-mm1wtgtq6sjk68'
     ],
     link: 'https://s.shopee.com.br/4B29FkSkch?share_channel_code=1'
+  },
+  {
+    id: 'produto-014',
+    nome: 'Kit 5 Escovas de Cabelo + Touca de Cetim',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-7r98o-may3rf8imbnze8',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-may3rf8imbnze8',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9g746l2tekida',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9g746l2ut4y71',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9hfm78qhpvdbc',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-m9g746l2w7pea6',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rfhz-m3aol2qdt7yu8a'
+    ],
+    link: 'https://s.shopee.com.br/AKcmb7vGOs?share_channel_code=1'
   }
 
 ];
