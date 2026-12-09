@@ -234,6 +234,17 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/sg-11134201-825zy-mjis1u0uqp6q78'
     ],
     link: 'https://s.shopee.com.br/7fc1QKbmFM?share_channel_code=1'
+  },
+  {
+    id: 'produto-016',
+    nome: 'Kit 3 Antipulgas e Carrapatos Simparic para Cães 10 a 20 kg',
+    categoria: 'Pets',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820ls-mtzghrb2kr2bd5',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820ls-mtzghrb2kr2bd5',
+      'https://down-br.img.susercontent.com/file/br-11134207-820la-mtzghrb2m5mrce'
+    ],
+    link: 'https://s.shopee.com.br/4B29G1ufXp?share_channel_code=1'
   }
 
 ];
