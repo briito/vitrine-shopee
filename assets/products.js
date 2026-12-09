@@ -410,6 +410,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134201-7r98o-m1ioorst30yy07'
     ],
     link: 'https://s.shopee.com.br/4B29GpAU9w?share_channel_code=1'
+  },
+  {
+    id: 'produto-028',
+    nome: 'Carregador Portátil Mini Power Bank 10000mAh',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-81zvk-mik9ovwbhszk62',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/sg-11134201-81zvk-mik9ovwbhszk62',
+      'https://down-br.img.susercontent.com/file/br-11134207-820l9-mutj8i7xaq6adf',
+      'https://down-br.img.susercontent.com/file/sg-11134201-81ztg-mik9ouc1hzpc84',
+      'https://down-br.img.susercontent.com/file/sg-11134201-81zvc-mik9oy1x22v79e',
+      'https://down-br.img.susercontent.com/file/sg-11134201-81ztt-mik9p0b3kt8g72',
+      'https://down-br.img.susercontent.com/file/br-11134201-820mf-mr1u4s9r4xzb81'
+    ],
+    link: 'https://s.shopee.com.br/80Erpu3ss3?share_channel_code=1'
   }
 
 ];
