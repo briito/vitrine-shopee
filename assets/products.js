@@ -219,6 +219,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/sg-11134201-7rfhz-m3aol2qdt7yu8a'
     ],
     link: 'https://s.shopee.com.br/AKcmb7vGOs?share_channel_code=1'
+  },
+  {
+    id: 'produto-015',
+    nome: 'Máquina de Cortar Cabelo Dragão',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820m9-mnqfxvmmdwjo82',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820m9-mnqfxvmmdwjo82',
+      'https://down-br.img.susercontent.com/file/sg-11134201-825zq-mjis1sxq3keb90',
+      'https://down-br.img.susercontent.com/file/br-11134207-820ln-mnqfxvmmb3es9a',
+      'https://down-br.img.susercontent.com/file/br-11134207-820le-mnqfxvmm6vpg62',
+      'https://down-br.img.susercontent.com/file/br-11134207-820l4-mnqfxvmm8a9w2b',
+      'https://down-br.img.susercontent.com/file/sg-11134201-825zy-mjis1u0uqp6q78'
+    ],
+    link: 'https://s.shopee.com.br/7fc1QKbmFM?share_channel_code=1'
   }
 
 ];
