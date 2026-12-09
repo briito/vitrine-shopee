@@ -88,7 +88,7 @@ window.PRODUTOS = [
   {
     id: 'produto-006',
     nome: 'Smart Watch Tela Infinita com Duas Pulseiras',
-    categoria: 'Tecnologia',
+    categoria: 'Tecnologia e Eletrônicos',
     imagem: 'https://down-br.img.susercontent.com/file/cn-11134207-7ras8-m92pfyfsgsdu73',
     imagens: [
       'https://down-br.img.susercontent.com/file/cn-11134207-7ras8-m92pfyfsgsdu73',
@@ -103,7 +103,7 @@ window.PRODUTOS = [
   {
     id: 'produto-007',
     nome: 'Fone Gamer ATTACK SHARK L80PRO',
-    categoria: 'Tecnologia',
+    categoria: 'Tecnologia e Eletrônicos',
     imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-8258j-mqx0quay40zpea',
     imagens: [
       'https://down-br.img.susercontent.com/file/sg-11134201-8258j-mqx0quay40zpea',
@@ -116,4 +116,4 @@ window.PRODUTOS = [
     link: 'https://s.shopee.com.br/1157T2np93?share_channel_code=1'
   }
 ];
-window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
+window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
