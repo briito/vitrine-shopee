@@ -350,6 +350,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-820lp-mq70l9h37lkz5d'
     ],
     link: 'https://s.shopee.com.br/8VB8QNdl4r?share_channel_code=1'
+  },
+  {
+    id: 'produto-024',
+    nome: 'Lavadora de Alta Pressão Sem Fio 48V',
+    categoria: 'Ferramentas',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820l7-mtxysxdl90jma6',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820l7-mtxysxdl90jma6',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lq-mtxysxdkl4w1c7',
+      'https://down-br.img.susercontent.com/file/br-11134207-820l5-muxakgdmcflu1f',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-mawcsa5prchl13',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-mawb5nb4nkb364',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-mawcsa5pbwjzc1'
+    ],
+    link: 'https://s.shopee.com.br/1qeEUBb3Sw?share_channel_code=1'
   }
 
 ];
