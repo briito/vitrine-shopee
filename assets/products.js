@@ -275,6 +275,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-820lt-mpayljykms5hb2'
     ],
     link: 'https://s.shopee.com.br/6fjUEhfDI9?share_channel_code=1'
+  },
+  {
+    id: 'produto-019',
+    nome: 'Tapete Gelado 40x50 para Pets',
+    categoria: 'Pets',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820m6-mm97do07qhvkd4',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820m6-mm97do07qhvkd4',
+      'https://down-br.img.susercontent.com/file/br-11134207-820l6-mtpkz27qtxc353',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lh-mtpkz27qwqgz5c',
+      'https://down-br.img.susercontent.com/file/br-11134207-820me-mtpkz27qvbwjb2',
+      'https://down-br.img.susercontent.com/file/br-11134207-820ly-mtpkz27qsirn8a',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lz-mtpkz27qzjlv7d'
+    ],
+    link: 'https://s.shopee.com.br/6VQ42Pjm6j?share_channel_code=1'
   }
 
 ];
