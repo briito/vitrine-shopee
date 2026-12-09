@@ -305,6 +305,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-820ld-msk4tub3mex3d5'
     ],
     link: 'https://s.shopee.com.br/AKcmbVBxTP?share_channel_code=1'
+  },
+  {
+    id: 'produto-021',
+    nome: 'Parafusadeira Furadeira Sem Fio 12V com Maleta',
+    categoria: 'Ferramentas',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-7r98o-lrngpsukhf5wk5c',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-lrngpsukhf5wk5c',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-lrngpsukfrc4a0',
+      'https://down-br.img.susercontent.com/file/0637de086c70574ab3cee0cd4496e562',
+      'https://down-br.img.susercontent.com/file/673725f9070cd0ef13a4082664d39d49',
+      'https://down-br.img.susercontent.com/file/676cbc4357dc0dc7852a5ecf7d50ef',
+      'https://down-br.img.susercontent.com/file/eacf8660d8df759ae94c432dd015c3b9'
+    ],
+    link: 'https://s.shopee.com.br/60TnRjEoB5?share_channel_code=1'
   }
 
 ];
