@@ -114,6 +114,54 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/sg-11134301-8258u-mq5yqnyqjkel12'
     ],
     link: 'https://s.shopee.com.br/1157T2np93?share_channel_code=1'
+  },
+  {
+    id: 'produto-008',
+    nome: 'Monitor de Pressão Arterial de Pulso',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-7rdxp-mdjb1euhtihwdd',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdxp-mdjb1euhtihwdd',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdy6-mdjb1fvecwsc8f',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdxc-mdjb1gumvy0450',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdwn-mdjb1hj1w5hwdb',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdxr-mdjb1in09okke4',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdxm-mdjb1jmstczgba'
+    ],
+    link: 'https://s.shopee.com.br/1qeESmRmwD?share_channel_code=1'
   }
+,
+  {
+    id: 'produto-009',
+    nome: 'Controle Sem Fio Camuflado para PS4',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134201-820ln-mqy84cx3cz5z92',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134201-820ln-mqy84cx3cz5z92',
+      'https://down-br.img.susercontent.com/file/sg-11134201-82602-mlhk2jl9wl5baf',
+      'https://down-br.img.susercontent.com/file/br-11134201-820l7-mr4nzhye7w1wec',
+      'https://down-br.img.susercontent.com/file/sg-11134201-824j3-me80345grric60',
+      'https://down-br.img.susercontent.com/file/sg-11134201-824jc-me8034m6h3401a',
+      'https://down-br.img.susercontent.com/file/br-11134201-820m2-mr4nzn9849adc7'
+    ],
+    link: 'https://s.shopee.com.br/1CaHRCNFm?share_channel_code=1'
+  }
+,
+  {
+    id: 'produto-010',
+    nome: 'Fone Bluetooth Clip 2026',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-822z6-mi18hwdqicxsc0',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/sg-11134201-822z6-mi18hwdqicxsc0',
+      'https://down-br.img.susercontent.com/file/sg-11134201-82300-mi010hslxf5scc',
+      'https://down-br.img.susercontent.com/file/sg-11134201-822ya-mi010guawzy80b',
+      'https://down-br.img.susercontent.com/file/sg-11134201-822ww-mi010kk4hhq962',
+      'https://down-br.img.susercontent.com/file/sg-11134201-822xr-mi143melq9kxf7',
+      'https://down-br.img.susercontent.com/file/sg-11134201-822zp-mi143mzne2o227'
+    ],
+    link: 'https://s.shopee.com.br/70MKcU7GgU?share_channel_code=1'
+  }
+
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
