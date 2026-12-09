@@ -440,6 +440,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/sg-11134201-8262y-mli71cb67bi994'
     ],
     link: 'https://s.shopee.com.br/6AnDeZaNz5?share_channel_code=1'
+  },
+  {
+    id: 'produto-030',
+    nome: 'Cabo Carregador Tipo C 2 Metros Turbo',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820l8-muxk686c53b4ab',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820l8-muxk686c53b4ab',
+      'https://down-br.img.susercontent.com/file/br-11134207-820m3-muxk686c3oqoc9',
+      'https://down-br.img.susercontent.com/file/br-11134207-820la-muxk686c6hvk0b',
+      'https://down-br.img.susercontent.com/file/br-11134207-820ly-muxlty3mfabk1b',
+      'https://down-br.img.susercontent.com/file/br-11134207-820ly-muxlty3mgow096',
+      'https://down-br.img.susercontent.com/file/br-11134207-820l9-muxlty3mji0w73'
+    ],
+    link: 'https://s.shopee.com.br/4LLZTInoFU?share_channel_code=1'
   }
 
 ];
