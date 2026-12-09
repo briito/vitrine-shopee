@@ -398,7 +398,7 @@ window.PRODUTOS = [
   },
   {
     id: 'produto-027',
-    nome: 'Suporte Porta Celular Moto Bike à Prova d'Água 360°',
+    nome: "Suporte Porta Celular Moto Bike à Prova d'Água 360°",
     categoria: 'Celular e Acessórios',
     imagem: 'https://down-br.img.susercontent.com/file/br-11134201-7r98o-m1ioorbbsm3532',
     imagens: [
