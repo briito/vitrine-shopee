@@ -174,6 +174,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/696fa655fff18e6e3212b61c3e840e74'
     ],
     link: 'https://s.shopee.com.br/60TnQuiD0i?share_channel_code=1'
+  },
+  {
+    id: 'produto-012',
+    nome: 'Massageador Facial 4 em 1 KA-6373',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-8259f-mwhbrvzydedhda',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/sg-11134201-8259f-mwhbrvzydedhda',
+      'https://down-br.img.susercontent.com/file/sg-11134201-825at-mwhbrvq75z4d88',
+      'https://down-br.img.susercontent.com/file/sg-11134201-8259b-mwhbrwyd1tdsb2',
+      'https://down-br.img.susercontent.com/file/sg-11134201-8258h-mwhbrw2i9c7ifa',
+      'https://down-br.img.susercontent.com/file/sg-11134201-8259a-mwhbrw2cwxzja3',
+      'https://down-br.img.susercontent.com/file/sg-11134201-8258r-mwhbrw4ldczz8f'
+    ],
+    link: 'https://s.shopee.com.br/70MKcozCIg?share_channel_code=1'
   }
 
 ];
