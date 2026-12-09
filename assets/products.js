@@ -335,6 +335,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/sg-11134201-82592-mqzsnbkj85c670'
     ],
     link: 'https://s.shopee.com.br/8AYI1k1lTA?share_channel_code=1'
+  },
+  {
+    id: 'produto-023',
+    nome: 'Mangueira de Jardim Anti-Torção 5 a 50 Metros',
+    categoria: 'Ferramentas',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820m3-mrt3kajsc2kmc8',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820m3-mrt3kajsc2kmc8',
+      'https://down-br.img.susercontent.com/file/br-11134207-820mh-mrt3kajh962s2e',
+      'https://down-br.img.susercontent.com/file/br-11134207-820li-mrt3kajyb093cf',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lp-mrt3kajyt9mv53',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lg-mq70l9gyyhohae',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lp-mq70l9h37lkz5d'
+    ],
+    link: 'https://s.shopee.com.br/8VB8QNdl4r?share_channel_code=1'
   }
 
 ];
