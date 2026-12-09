@@ -245,6 +245,21 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-820la-mtzghrb2m5mrce'
     ],
     link: 'https://s.shopee.com.br/4B29G1ufXp?share_channel_code=1'
+  },
+  {
+    id: 'produto-017',
+    nome: 'Fonte Bebedouro H2O Plus 1.5L com Torneira Inox',
+    categoria: 'Pets',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-820m9-mpxzyubpkw023d',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-820m9-mpxzyubpkw023d',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lo-mptpu3hht53492',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lv-mptpu3hhxcsg7f',
+      'https://down-br.img.susercontent.com/file/br-11134207-820md-mptpu3hhvy800b',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lb-mptpu3hhnitcb1',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lj-mptpu3hhujnkd9'
+    ],
+    link: 'https://s.shopee.com.br/7Afkpb8urE?share_channel_code=1'
   }
 
 ];
